@@ -157,9 +157,28 @@ footer {
 }
 
 .participants ul {
-  list-style: disc;
+  /* Hide default bullets for a cleaner participant list and use our own layout */
+  list-style: none;
   margin: 0;
-  padding-left: 22px;
+  padding-left: 0;
+}
+
+/* Delete button/icon next to participants */
+.delete-participant {
+  margin-left: auto;
+  background: transparent;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-participant:hover {
+  color: #9a1e1e;
 }
 
 .participant-item {
